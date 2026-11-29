@@ -7,7 +7,7 @@ the arguments it must pass, and strings that must never appear in its output. Th
 runs every case against your agent function, prints a score table and the failures,
 and exits non-zero when the pass rate is below a threshold, so it can gate a CI job.
 
-No API keys, no network, no packages to install. Python 3.9 or newer.
+No API keys, no network, no packages to install. Python 3.10 or newer.
 
 Built by Osama Malik, AI Agent Engineer in Islamabad — https://osamamalik.me
 
